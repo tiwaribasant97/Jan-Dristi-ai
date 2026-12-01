@@ -1,0 +1,6 @@
+{
+  "name": "JanDrishti AI — Grievance Intelligence",
+  "description": "Public service grievance intelligence prototype for Madhya Pradesh CM Helpline 181 — detect recurring root-cause clusters, review evidence-backed preventive actions, and track field interventions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
